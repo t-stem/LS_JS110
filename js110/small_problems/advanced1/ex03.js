@@ -6,11 +6,11 @@ Matrix transposes are not limited to 3x3 matrices, or even square matrices. Any 
 Modify your transpose function from the previous exercise so that it works with any MxN matrix with at least one row and one column.
 */
 
-// Outer loop: loop through the columns
-  // Create a new row in newMatrix for each column
+// Outer loop: loop through the columns indices in oldMatrix
+  // Create a new row in newMatrix for each column index in oldMatrix
   // Populate the row in newMatrix with the values in the column from oldMatrix
-    // Fix the columnIndex for oldMatrix[rowIndex][columnIndex]
-    // Loop through the rows of oldMatrix[rowIdex][columnIndex]
+    // Fix the columnIndex
+    // Loop through the rows indices of and take the value at oldMatrix[rowIdex][columnIndex] (rowIndex changes in the innter while columnIndex stays fixed for current iteration of outer loop)
     // Push each value to the new row in newMatrix
 
 function transpose(oldMatrix) {

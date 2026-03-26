@@ -27,7 +27,7 @@ ALGORITHM
 
 */
 
-function fridayThe13ths(year) {
+function fridayThe13ths2(year) {
   let month13 = [];
   let friday13 = [];
 
@@ -43,6 +43,10 @@ function fridayThe13ths(year) {
   })
 
   return friday13.length;
+}
+
+function fridayThe13ths(year) {
+  
 }
 
 console.log(fridayThe13ths(2017));      // 2

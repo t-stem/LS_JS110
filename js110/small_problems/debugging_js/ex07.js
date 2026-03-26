@@ -32,7 +32,7 @@ function targetRoll(characterValue) {
       break; // ADDED BREAK STATEMENT
     case 20:
       automaticSuccess();
-      break; // ADDED BREAK STATEMENT
+      break; // ADDED BREAK STATEMENTg
     default:
       void (result >= characterValue ? success() : fail());
   }

@@ -23,7 +23,7 @@ function diamond(oddInt) {
     let spacesOneSide = ' '.repeat(totalSpaces / 2);
     let asterisks = '*'.repeat(i);
  
-    halfDiamond = halfDiamond + spacesOneSide + asterisks + spacesOneSide + '\n';
+    halfDiamond = halfDiamond + spacesOneSide + asterisks + spacesOneSide + (oddInt === 1 ? '' : '\n');
   }
 
   let middleRow = '*'.repeat(oddInt);

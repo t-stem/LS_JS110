@@ -23,7 +23,7 @@ function letterCaseCount1(inputString) {
 }
 
 function letterCaseCount(inputString) {
-  let counts = {lowercase: 0, uppercase: 0, neither:0};
+  let counts = {lowercase: 0, uppercase: 0, neither: 0};
 
   for (let char of inputString) {
     if (char >= 'A' && char <= 'Z') {

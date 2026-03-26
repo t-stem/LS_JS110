@@ -16,7 +16,7 @@ function isUppercase2(inputString) {
   return true;
 }
 
-function isUppercase(inputString) { // alternative shorter version
+function isUppercase(inputString) { // alternative shorter versiong
   let sanitizedString = inputString.replace(/[^a-z]/gi, "");
 
   return sanitizedString === sanitizedString.toUpperCase();

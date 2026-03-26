@@ -33,7 +33,7 @@ ALGORITHMS
 Return counter
 */
 
-function countSubstrings(mainString, substring) {
+function countSubstrings2(mainString, substring) {
   if (!mainString.includes(substring)) {
     return 0;
   }

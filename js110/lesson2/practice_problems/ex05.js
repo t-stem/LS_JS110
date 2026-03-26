@@ -26,4 +26,4 @@ Object.values(munsters).forEach(personObj => {
   }
 });
 
-console.log(ageTotal);
+console.log(ageTotal);(klj)

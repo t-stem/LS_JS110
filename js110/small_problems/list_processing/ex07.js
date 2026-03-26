@@ -4,7 +4,7 @@ of each leading subsequence in that array. Examine the examples to see what we m
 You may assume that the array always contains at least one number.
 */
 
-function sumOfSums(numbersArray) {
+function sumOfSums2(numbersArray) {
   let result = 0;
   for (let i = 1; i <= numbersArray.length; i += 1) {
     result += numbersArray
